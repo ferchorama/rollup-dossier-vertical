@@ -20,6 +20,22 @@ from GitHub at a pinned commit) and runs `scripts/doctor.py`, which lists anythi
 Per-machine values (Earshot) come from environment variables or `~/.rollup-local.json`; nothing in the
 skill names a path on any particular computer.
 
+## Where your files go
+
+Never inside this skill's folder. Pick the project folder in this order:
+1. **A folder the user names** for this job: use it.
+2. **Otherwise `vertical_root`** in `~/.rollup-local.json`, the one per-machine settings file every Rollup
+   skill reads (also `ROLLUP_VERTICAL_ROOT` as an environment variable).
+3. **Still unknown:** ask the user once where vertical films should live, then save the answer so no
+   later session asks again:
+   `python -c "import json,os,sys;p=os.path.expanduser('~/.rollup-local.json');d=json.load(open(p)) if os.path.exists(p) else {};d['vertical_root']=sys.argv[1];json.dump(d,open(p,'w'),indent=2)" "<their folder>"`
+
+Inside it, create `<vertical root>/<date>/<Title>/` with the numbered folders described in
+`references/folders.md`; finals go at the date root as `<date> - <Title> - FINAL vN - <Andy|Robbie>.mp4`,
+and a new cut is always a new, higher `vN`.
+Venvs, model caches and toolchains go in the project folder too, never in the skill or the user profile.
+Say the folder you used in your reply.
+
 ## When the user's words decide (standing rulings — never re-ask)
 
 | Ruling | Origin |
