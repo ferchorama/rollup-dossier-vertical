@@ -1,0 +1,24 @@
+{
+  "name": "nvidia-secret-clause",
+  "private": true,
+  "type": "module",
+  "scripts": { "studio": "remotion studio src/index.ts", "tsc": "tsc --noEmit" },
+  "dependencies": {
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@remotion/paths": "4.0.547",
+    "@remotion/noise": "4.0.547",
+    "@remotion/motion-blur": "4.0.547",
+    "@remotion/layout-utils": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/three": "4.0.547",
+    "@react-three/fiber": "9.4.0",
+    "three": "0.180.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.547",
+    "lucide-react": "0.554.0"
+  },
+  "devDependencies": { "@types/react": "19.2.2", "@types/three": "0.180.0", "typescript": "5.9.3" }
+}

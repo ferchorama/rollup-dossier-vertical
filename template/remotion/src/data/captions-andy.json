@@ -1,0 +1,2001 @@
+{
+ "metrics": {
+  "font": "Montserrat-Black.ttf",
+  "fontSize": 124,
+  "cap": 87,
+  "trackingPx": -1.24,
+  "spacePx": 35.76,
+  "outline": 5,
+  "padTop": 28.40816326530612,
+  "padBot": 15.979591836734695,
+  "padX": 10.653061224489795,
+  "yellow": "#FEEB02",
+  "maxLine": 928.8,
+  "capTopFromAscender": 34,
+  "ascent": 121,
+  "descent": 32
+ },
+ "pages": [
+  {
+   "start": 0.14,
+   "end": 0.7,
+   "words": [
+    {
+     "text": "NVIDIA",
+     "start": 0.14,
+     "end": 0.48
+    },
+    {
+     "text": "IS",
+     "start": 0.56,
+     "end": 0.64
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 0.7,
+   "end": 1.08,
+   "words": [
+    {
+     "text": "DOWN",
+     "start": 0.7,
+     "end": 0.9
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 1.08,
+   "end": 1.861,
+   "words": [
+    {
+     "text": "FORTY",
+     "start": 1.08,
+     "end": 1.32
+    },
+    {
+     "text": "FIVE",
+     "start": 1.52,
+     "end": 1.801
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 1.861,
+   "end": 2.381,
+   "words": [
+    {
+     "text": "PERCENT",
+     "start": 1.861,
+     "end": 2.321
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 2.381,
+   "end": 2.601,
+   "words": [
+    {
+     "text": "SINCE",
+     "start": 2.381,
+     "end": 2.561
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 2.601,
+   "end": 3.441,
+   "words": [
+    {
+     "text": "OCTOBER.",
+     "start": 2.601,
+     "end": 3.041
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 3.541,
+   "end": 3.841,
+   "words": [
+    {
+     "text": "NOW",
+     "start": 3.541,
+     "end": 3.701
+    },
+    {
+     "text": "WE",
+     "start": 3.761,
+     "end": 3.801
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 3.841,
+   "end": 4.121,
+   "words": [
+    {
+     "text": "KNOW",
+     "start": 3.841,
+     "end": 3.981
+    },
+    {
+     "text": "THE",
+     "start": 4.001,
+     "end": 4.081
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 4.121,
+   "end": 4.641,
+   "words": [
+    {
+     "text": "CLAUSE",
+     "start": 4.121,
+     "end": 4.481
+    },
+    {
+     "text": "IT",
+     "start": 4.541,
+     "end": 4.621
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 4.641,
+   "end": 5.282,
+   "words": [
+    {
+     "text": "KEPT",
+     "start": 4.641,
+     "end": 4.821
+    },
+    {
+     "text": "QUIET",
+     "start": 4.881,
+     "end": 5.242
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 5.282,
+   "end": 5.862,
+   "words": [
+    {
+     "text": "FOR",
+     "start": 5.282,
+     "end": 5.382
+    },
+    {
+     "text": "SIX",
+     "start": 5.542,
+     "end": 5.702
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 5.862,
+   "end": 6.622000000000001,
+   "words": [
+    {
+     "text": "YEARS.",
+     "start": 5.862,
+     "end": 6.222
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 6.722,
+   "end": 7.642,
+   "words": [
+    {
+     "text": "IN",
+     "start": 6.722,
+     "end": 6.802
+    },
+    {
+     "text": "2020,",
+     "start": 6.842,
+     "end": 7.602
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 7.642,
+   "end": 8.042,
+   "words": [
+    {
+     "text": "NVIDIA",
+     "start": 7.642,
+     "end": 7.982
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 8.042,
+   "end": 8.343,
+   "words": [
+    {
+     "text": "BOUGHT",
+     "start": 8.042,
+     "end": 8.243
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 8.343,
+   "end": 9.083,
+   "words": [
+    {
+     "text": "MELLANOX,",
+     "start": 8.343,
+     "end": 8.783
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 9.083,
+   "end": 9.603,
+   "words": [
+    {
+     "text": "AN",
+     "start": 9.083,
+     "end": 9.143
+    },
+    {
+     "text": "ISRAELI",
+     "start": 9.203,
+     "end": 9.543
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 9.603,
+   "end": 10.103,
+   "words": [
+    {
+     "text": "NETWORKING",
+     "start": 9.603,
+     "end": 10.043
+    }
+   ],
+   "scale": 0.9957
+  },
+  {
+   "start": 10.103,
+   "end": 10.923,
+   "words": [
+    {
+     "text": "FIRM,",
+     "start": 10.103,
+     "end": 10.343
+    },
+    {
+     "text": "FOR",
+     "start": 10.443,
+     "end": 10.543
+    },
+    {
+     "text": "SIX",
+     "start": 10.683,
+     "end": 10.823
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 10.923,
+   "end": 11.584,
+   "words": [
+    {
+     "text": "POINT",
+     "start": 10.923,
+     "end": 11.163
+    },
+    {
+     "text": "NINE",
+     "start": 11.203,
+     "end": 11.464
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 11.584,
+   "end": 11.964,
+   "words": [
+    {
+     "text": "BILLION",
+     "start": 11.584,
+     "end": 11.924
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 11.964,
+   "end": 12.804,
+   "words": [
+    {
+     "text": "DOLLARS.",
+     "start": 11.964,
+     "end": 12.404
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 12.884,
+   "end": 13.504,
+   "words": [
+    {
+     "text": "BEIJING",
+     "start": 12.884,
+     "end": 13.304
+    },
+    {
+     "text": "HAD",
+     "start": 13.364,
+     "end": 13.484
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 13.504,
+   "end": 14.444,
+   "words": [
+    {
+     "text": "TO",
+     "start": 13.504,
+     "end": 13.544
+    },
+    {
+     "text": "SIGN",
+     "start": 13.624,
+     "end": 13.824
+    },
+    {
+     "text": "OFF.",
+     "start": 13.884,
+     "end": 14.044
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 14.504,
+   "end": 15.225,
+   "words": [
+    {
+     "text": "CHINA",
+     "start": 14.504,
+     "end": 14.785
+    },
+    {
+     "text": "SET",
+     "start": 14.905,
+     "end": 15.065
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 15.225,
+   "end": 15.545,
+   "words": [
+    {
+     "text": "SEVEN",
+     "start": 15.225,
+     "end": 15.485
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 15.545,
+   "end": 16.485,
+   "words": [
+    {
+     "text": "CONDITIONS.",
+     "start": 15.545,
+     "end": 16.085
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 16.425,
+   "end": 17.085,
+   "words": [
+    {
+     "text": "TWO",
+     "start": 16.425,
+     "end": 16.665
+    },
+    {
+     "text": "STAYED",
+     "start": 16.825,
+     "end": 17.065
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 17.085,
+   "end": 18.084999999999997,
+   "words": [
+    {
+     "text": "CONFIDENTIAL.",
+     "start": 17.085,
+     "end": 17.685
+    }
+   ],
+   "scale": 0.9034
+  },
+  {
+   "start": 18.266,
+   "end": 19.006,
+   "words": [
+    {
+     "text": "LAST",
+     "start": 18.266,
+     "end": 18.506
+    },
+    {
+     "text": "WEEK,",
+     "start": 18.546,
+     "end": 18.746
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 19.006,
+   "end": 19.426,
+   "words": [
+    {
+     "text": "NVIDIA'S",
+     "start": 19.006,
+     "end": 19.366
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 19.426,
+   "end": 19.746,
+   "words": [
+    {
+     "text": "LAWYER",
+     "start": 19.426,
+     "end": 19.686
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 19.746,
+   "end": 19.986,
+   "words": [
+    {
+     "text": "TOLD",
+     "start": 19.746,
+     "end": 19.946
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 19.986,
+   "end": 20.406,
+   "words": [
+    {
+     "text": "CONGRESS",
+     "start": 19.986,
+     "end": 20.346
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 20.406,
+   "end": 21.447,
+   "words": [
+    {
+     "text": "ABOUT",
+     "start": 20.406,
+     "end": 20.646
+    },
+    {
+     "text": "ONE:",
+     "start": 20.786,
+     "end": 20.966
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 21.447,
+   "end": 21.867,
+   "words": [
+    {
+     "text": "THEY",
+     "start": 21.447,
+     "end": 21.547
+    },
+    {
+     "text": "DIDN'T",
+     "start": 21.607,
+     "end": 21.847
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 21.867,
+   "end": 22.307,
+   "words": [
+    {
+     "text": "WANT",
+     "start": 21.867,
+     "end": 22.027
+    },
+    {
+     "text": "US",
+     "start": 22.047,
+     "end": 22.127
+    },
+    {
+     "text": "TO",
+     "start": 22.167,
+     "end": 22.247
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 22.307,
+   "end": 22.567,
+   "words": [
+    {
+     "text": "MOVE",
+     "start": 22.307,
+     "end": 22.507
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 22.567,
+   "end": 23.107,
+   "words": [
+    {
+     "text": "MELLANOX",
+     "start": 22.567,
+     "end": 22.987
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 23.107,
+   "end": 24.127,
+   "words": [
+    {
+     "text": "TO",
+     "start": 23.107,
+     "end": 23.167
+    },
+    {
+     "text": "THE",
+     "start": 23.187,
+     "end": 23.267
+    },
+    {
+     "text": "U.S.",
+     "start": 23.387,
+     "end": 23.727
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 24.407,
+   "end": 24.728,
+   "words": [
+    {
+     "text": "WHY",
+     "start": 24.407,
+     "end": 24.568
+    },
+    {
+     "text": "IT",
+     "start": 24.608,
+     "end": 24.688
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 24.728,
+   "end": 25.508,
+   "words": [
+    {
+     "text": "MATTERS.",
+     "start": 24.728,
+     "end": 25.108
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 25.648,
+   "end": 26.288,
+   "words": [
+    {
+     "text": "U.S.",
+     "start": 25.648,
+     "end": 25.888
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 25.988,
+   "end": 26.508,
+   "words": [
+    {
+     "text": "RULES",
+     "start": 25.988,
+     "end": 26.288
+    },
+    {
+     "text": "LET",
+     "start": 26.348,
+     "end": 26.468
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 26.508,
+   "end": 27.128,
+   "words": [
+    {
+     "text": "CHINA",
+     "start": 26.508,
+     "end": 26.788
+    },
+    {
+     "text": "BUY",
+     "start": 26.848,
+     "end": 27.028
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 27.128,
+   "end": 27.488,
+   "words": [
+    {
+     "text": "ONLY",
+     "start": 27.128,
+     "end": 27.328
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 27.488,
+   "end": 28.009,
+   "words": [
+    {
+     "text": "SLOWER",
+     "start": 27.488,
+     "end": 27.869
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 28.009,
+   "end": 28.389,
+   "words": [
+    {
+     "text": "NVIDIA",
+     "start": 28.009,
+     "end": 28.289
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 28.389,
+   "end": 29.069,
+   "words": [
+    {
+     "text": "CHIPS.",
+     "start": 28.389,
+     "end": 28.669
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 29.089,
+   "end": 29.429,
+   "words": [
+    {
+     "text": "FAST",
+     "start": 29.089,
+     "end": 29.369
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 29.429,
+   "end": 29.929,
+   "words": [
+    {
+     "text": "NETWORKING",
+     "start": 29.429,
+     "end": 29.889
+    }
+   ],
+   "scale": 0.9957
+  },
+  {
+   "start": 29.929,
+   "end": 30.529,
+   "words": [
+    {
+     "text": "LETS",
+     "start": 29.929,
+     "end": 30.109
+    },
+    {
+     "text": "LABS",
+     "start": 30.169,
+     "end": 30.449
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 30.529,
+   "end": 30.95,
+   "words": [
+    {
+     "text": "CHAIN",
+     "start": 30.529,
+     "end": 30.789
+    },
+    {
+     "text": "THEM",
+     "start": 30.809,
+     "end": 30.93
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 30.95,
+   "end": 31.15,
+   "words": [
+    {
+     "text": "INTO",
+     "start": 30.95,
+     "end": 31.09
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 31.15,
+   "end": 31.47,
+   "words": [
+    {
+     "text": "SOMETHING",
+     "start": 31.15,
+     "end": 31.43
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 31.47,
+   "end": 32.29,
+   "words": [
+    {
+     "text": "FASTER.",
+     "start": 31.47,
+     "end": 31.89
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 32.33,
+   "end": 32.93,
+   "words": [
+    {
+     "text": "DEEPSEEK'S",
+     "start": 32.33,
+     "end": 32.81
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 32.93,
+   "end": 33.13,
+   "words": [
+    {
+     "text": "OWN",
+     "start": 32.93,
+     "end": 33.07
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 33.13,
+   "end": 33.89,
+   "words": [
+    {
+     "text": "REPORT:",
+     "start": 33.13,
+     "end": 33.49
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 33.89,
+   "end": 34.191,
+   "words": [
+    {
+     "text": "TWO",
+     "start": 33.89,
+     "end": 34.07
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 34.191,
+   "end": 34.631,
+   "words": [
+    {
+     "text": "THOUSAND",
+     "start": 34.191,
+     "end": 34.611
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 34.631,
+   "end": 35.091,
+   "words": [
+    {
+     "text": "OF",
+     "start": 34.631,
+     "end": 34.691
+    },
+    {
+     "text": "THEM,",
+     "start": 34.731,
+     "end": 34.851
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 35.091,
+   "end": 35.431,
+   "words": [
+    {
+     "text": "CHAINED",
+     "start": 35.091,
+     "end": 35.411
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 35.431,
+   "end": 35.571,
+   "words": [
+    {
+     "text": "WITH",
+     "start": 35.431,
+     "end": 35.551
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 35.571,
+   "end": 36.571,
+   "words": [
+    {
+     "text": "INFINIBAND.",
+     "start": 35.571,
+     "end": 36.171
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 36.691,
+   "end": 37.111,
+   "words": [
+    {
+     "text": "NVIDIA'S",
+     "start": 36.691,
+     "end": 37.051
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 37.111,
+   "end": 37.432,
+   "words": [
+    {
+     "text": "LAWYER",
+     "start": 37.111,
+     "end": 37.371
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 37.432,
+   "end": 38.092,
+   "words": [
+    {
+     "text": "CALLED",
+     "start": 37.432,
+     "end": 37.692
+    },
+    {
+     "text": "IT",
+     "start": 37.712,
+     "end": 37.792
+    },
+    {
+     "text": "A",
+     "start": 37.912,
+     "end": 37.932
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 38.092,
+   "end": 38.432,
+   "words": [
+    {
+     "text": "WEIRD",
+     "start": 38.092,
+     "end": 38.372
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 38.432,
+   "end": 39.292,
+   "words": [
+    {
+     "text": "PROVISION.",
+     "start": 38.432,
+     "end": 38.892
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 39.332,
+   "end": 39.732,
+   "words": [
+    {
+     "text": "EASY",
+     "start": 39.332,
+     "end": 39.512
+    },
+    {
+     "text": "TO",
+     "start": 39.592,
+     "end": 39.652
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 39.732,
+   "end": 40.512,
+   "words": [
+    {
+     "text": "AGREE",
+     "start": 39.732,
+     "end": 39.972
+    },
+    {
+     "text": "TO.",
+     "start": 40.012,
+     "end": 40.112
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 40.753,
+   "end": 41.233,
+   "words": [
+    {
+     "text": "THEN",
+     "start": 40.753,
+     "end": 40.953
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 41.233,
+   "end": 41.633,
+   "words": [
+    {
+     "text": "MONDAY",
+     "start": 41.233,
+     "end": 41.553
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 41.633,
+   "end": 42.553,
+   "words": [
+    {
+     "text": "PILED",
+     "start": 41.633,
+     "end": 41.953
+    },
+    {
+     "text": "ON.",
+     "start": 41.993,
+     "end": 42.153
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 42.573,
+   "end": 43.273,
+   "words": [
+    {
+     "text": "AN",
+     "start": 42.573,
+     "end": 42.633
+    },
+    {
+     "text": "INVESTOR",
+     "start": 42.673,
+     "end": 43.113
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 43.273,
+   "end": 43.573,
+   "words": [
+    {
+     "text": "SUED",
+     "start": 43.273,
+     "end": 43.493
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 43.573,
+   "end": 44.014,
+   "words": [
+    {
+     "text": "NVIDIA'S",
+     "start": 43.573,
+     "end": 43.933
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 44.014,
+   "end": 44.514,
+   "words": [
+    {
+     "text": "BOARD",
+     "start": 44.014,
+     "end": 44.274
+    },
+    {
+     "text": "FOR",
+     "start": 44.314,
+     "end": 44.414
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 44.514,
+   "end": 45.134,
+   "words": [
+    {
+     "text": "REHIRING",
+     "start": 44.514,
+     "end": 45.094
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 45.134,
+   "end": 45.514,
+   "words": [
+    {
+     "text": "JENSEN",
+     "start": 45.134,
+     "end": 45.434
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 45.514,
+   "end": 45.874,
+   "words": [
+    {
+     "text": "HUANG",
+     "start": 45.514,
+     "end": 45.814
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 45.874,
+   "end": 46.274,
+   "words": [
+    {
+     "text": "AFTER",
+     "start": 45.874,
+     "end": 46.094
+    },
+    {
+     "text": "HIS",
+     "start": 46.134,
+     "end": 46.234
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 46.274,
+   "end": 47.034,
+   "words": [
+    {
+     "text": "AFFAIR.",
+     "start": 46.274,
+     "end": 46.634
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 47.054,
+   "end": 47.635,
+   "words": [
+    {
+     "text": "A",
+     "start": 47.054,
+     "end": 47.074
+    },
+    {
+     "text": "TAIWAN",
+     "start": 47.154,
+     "end": 47.535
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 47.635,
+   "end": 48.095,
+   "words": [
+    {
+     "text": "SMUGGLING",
+     "start": 47.635,
+     "end": 48.055
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 48.095,
+   "end": 48.395,
+   "words": [
+    {
+     "text": "CASE",
+     "start": 48.095,
+     "end": 48.335
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 48.395,
+   "end": 49.315,
+   "words": [
+    {
+     "text": "RESURFACED:",
+     "start": 48.395,
+     "end": 48.995
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 49.315,
+   "end": 49.615,
+   "words": [
+    {
+     "text": "NINE",
+     "start": 49.315,
+     "end": 49.575
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 49.615,
+   "end": 50.335,
+   "words": [
+    {
+     "text": "CHARGED,",
+     "start": 49.615,
+     "end": 50.055
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 50.335,
+   "end": 50.756,
+   "words": [
+    {
+     "text": "ONE",
+     "start": 50.335,
+     "end": 50.496
+    },
+    {
+     "text": "FROM",
+     "start": 50.536,
+     "end": 50.676
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 50.756,
+   "end": 51.756,
+   "words": [
+    {
+     "text": "NVIDIA,",
+     "start": 50.756,
+     "end": 51.076
+    },
+    {
+     "text": "OVER",
+     "start": 51.456,
+     "end": 51.616
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 51.756,
+   "end": 52.156,
+   "words": [
+    {
+     "text": "SEVENTY",
+     "start": 51.756,
+     "end": 52.076
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 52.156,
+   "end": 52.856,
+   "words": [
+    {
+     "text": "FOUR",
+     "start": 52.156,
+     "end": 52.376
+    },
+    {
+     "text": "AI",
+     "start": 52.496,
+     "end": 52.756
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 52.856,
+   "end": 53.256,
+   "words": [
+    {
+     "text": "SERVERS",
+     "start": 52.856,
+     "end": 53.196
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 53.256,
+   "end": 53.556,
+   "words": [
+    {
+     "text": "SENT",
+     "start": 53.256,
+     "end": 53.396
+    },
+    {
+     "text": "TO",
+     "start": 53.436,
+     "end": 53.496
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 53.556,
+   "end": 54.257,
+   "words": [
+    {
+     "text": "CHINA.",
+     "start": 53.556,
+     "end": 53.857
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 54.317,
+   "end": 54.697,
+   "words": [
+    {
+     "text": "SENATOR",
+     "start": 54.317,
+     "end": 54.637
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 54.697,
+   "end": 55.117,
+   "words": [
+    {
+     "text": "ELISSA",
+     "start": 54.697,
+     "end": 55.017
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 55.117,
+   "end": 55.637,
+   "words": [
+    {
+     "text": "SLOTKIN",
+     "start": 55.117,
+     "end": 55.577
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 55.637,
+   "end": 56.217,
+   "words": [
+    {
+     "text": "WANTS",
+     "start": 55.637,
+     "end": 55.857
+    },
+    {
+     "text": "TOP",
+     "start": 55.937,
+     "end": 56.137
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 56.217,
+   "end": 56.737,
+   "words": [
+    {
+     "text": "CHIP",
+     "start": 56.217,
+     "end": 56.377
+    },
+    {
+     "text": "SALES",
+     "start": 56.457,
+     "end": 56.697
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 56.737,
+   "end": 57.378,
+   "words": [
+    {
+     "text": "TO",
+     "start": 56.737,
+     "end": 56.797
+    },
+    {
+     "text": "CHINA",
+     "start": 56.877,
+     "end": 57.178
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 57.378,
+   "end": 58.158,
+   "words": [
+    {
+     "text": "STOPPED.",
+     "start": 57.378,
+     "end": 57.758
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 58.118,
+   "end": 58.598,
+   "words": [
+    {
+     "text": "THE",
+     "start": 58.118,
+     "end": 58.198
+    },
+    {
+     "text": "STOCK",
+     "start": 58.258,
+     "end": 58.518
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 58.598,
+   "end": 59.298,
+   "words": [
+    {
+     "text": "FELL",
+     "start": 58.598,
+     "end": 58.778
+    },
+    {
+     "text": "ALMOST",
+     "start": 58.898,
+     "end": 59.178
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 59.298,
+   "end": 60.358,
+   "words": [
+    {
+     "text": "SIX",
+     "start": 59.298,
+     "end": 59.438
+    },
+    {
+     "text": "PERCENT.",
+     "start": 59.538,
+     "end": 59.958
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 60.359,
+   "end": 60.879,
+   "words": [
+    {
+     "text": "ITS",
+     "start": 60.359,
+     "end": 60.479
+    },
+    {
+     "text": "DELAYED",
+     "start": 60.499,
+     "end": 60.819
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 60.879,
+   "end": 61.699,
+   "words": [
+    {
+     "text": "FILING",
+     "start": 60.879,
+     "end": 61.299
+    },
+    {
+     "text": "IS",
+     "start": 61.359,
+     "end": 61.439
+    },
+    {
+     "text": "DUE",
+     "start": 61.499,
+     "end": 61.639
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 61.699,
+   "end": 62.519,
+   "words": [
+    {
+     "text": "WEDNESDAY.",
+     "start": 61.699,
+     "end": 62.119
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 62.639,
+   "end": 62.899,
+   "words": [
+    {
+     "text": "NOT",
+     "start": 62.639,
+     "end": 62.819
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 62.899,
+   "end": 63.339,
+   "words": [
+    {
+     "text": "EVERYONE'S",
+     "start": 62.899,
+     "end": 63.299
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 63.339,
+   "end": 64.18,
+   "words": [
+    {
+     "text": "PANICKING.",
+     "start": 63.339,
+     "end": 63.78
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 64.14,
+   "end": 64.26,
+   "words": [
+    {
+     "text": "THE",
+     "start": 64.14,
+     "end": 64.22
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 64.26,
+   "end": 64.6,
+   "words": [
+    {
+     "text": "ATTORNEY",
+     "start": 64.26,
+     "end": 64.54
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 64.6,
+   "end": 65.02,
+   "words": [
+    {
+     "text": "GENERAL",
+     "start": 64.6,
+     "end": 64.94
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 65.02,
+   "end": 65.5,
+   "words": [
+    {
+     "text": "SAYS",
+     "start": 65.02,
+     "end": 65.22
+    },
+    {
+     "text": "THERE'S",
+     "start": 65.24,
+     "end": 65.42
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 65.5,
+   "end": 65.76,
+   "words": [
+    {
+     "text": "NO",
+     "start": 65.5,
+     "end": 65.6
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 65.76,
+   "end": 66.36,
+   "words": [
+    {
+     "text": "EVIDENCE,",
+     "start": 65.76,
+     "end": 66.2
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 66.36,
+   "end": 67.221,
+   "words": [
+    {
+     "text": "FOR",
+     "start": 66.36,
+     "end": 66.48
+    },
+    {
+     "text": "NOW,",
+     "start": 66.52,
+     "end": 66.741
+    },
+    {
+     "text": "OF",
+     "start": 67.081,
+     "end": 67.161
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 67.221,
+   "end": 67.821,
+   "words": [
+    {
+     "text": "CRIMES",
+     "start": 67.221,
+     "end": 67.561
+    },
+    {
+     "text": "BY",
+     "start": 67.621,
+     "end": 67.721
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 67.821,
+   "end": 68.541,
+   "words": [
+    {
+     "text": "NVIDIA",
+     "start": 67.821,
+     "end": 68.161
+    },
+    {
+     "text": "OR",
+     "start": 68.361,
+     "end": 68.461
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 68.541,
+   "end": 69.241,
+   "words": [
+    {
+     "text": "HUANG.",
+     "start": 68.541,
+     "end": 68.841
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 69.261,
+   "end": 69.621,
+   "words": [
+    {
+     "text": "HUANG'S",
+     "start": 69.261,
+     "end": 69.561
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 69.621,
+   "end": 70.522,
+   "words": [
+    {
+     "text": "OWN",
+     "start": 69.621,
+     "end": 69.741
+    },
+    {
+     "text": "LINE:",
+     "start": 69.781,
+     "end": 70.042
+    },
+    {
+     "text": "IT",
+     "start": 70.442,
+     "end": 70.502
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 70.522,
+   "end": 70.902,
+   "words": [
+    {
+     "text": "WASN'T",
+     "start": 70.522,
+     "end": 70.762
+    },
+    {
+     "text": "A",
+     "start": 70.782,
+     "end": 70.802
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 70.902,
+   "end": 71.682,
+   "words": [
+    {
+     "text": "SECRET,",
+     "start": 70.902,
+     "end": 71.282
+    },
+    {
+     "text": "IT'S",
+     "start": 71.502,
+     "end": 71.642
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 71.682,
+   "end": 71.882,
+   "words": [
+    {
+     "text": "A",
+     "start": 71.682,
+     "end": 71.702
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 71.882,
+   "end": 72.582,
+   "words": [
+    {
+     "text": "NON-PUBLIC",
+     "start": 71.882,
+     "end": 72.522
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 72.582,
+   "end": 73.402,
+   "words": [
+    {
+     "text": "AGREEMENT.",
+     "start": 72.582,
+     "end": 73.002
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 73.523,
+   "end": 74.203,
+   "words": [
+    {
+     "text": "FORTY",
+     "start": 73.523,
+     "end": 73.763
+    },
+    {
+     "text": "FIVE",
+     "start": 73.903,
+     "end": 74.163
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 74.203,
+   "end": 74.723,
+   "words": [
+    {
+     "text": "PERCENT",
+     "start": 74.203,
+     "end": 74.603
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 74.723,
+   "end": 75.483,
+   "words": [
+    {
+     "text": "GONE.",
+     "start": 74.723,
+     "end": 75.083
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 75.543,
+   "end": 75.983,
+   "words": [
+    {
+     "text": "WEDNESDAY'S",
+     "start": 75.543,
+     "end": 75.943
+    }
+   ],
+   "scale": 0.9386
+  },
+  {
+   "start": 75.983,
+   "end": 76.804,
+   "words": [
+    {
+     "text": "FILING:",
+     "start": 75.983,
+     "end": 76.343
+    },
+    {
+     "text": "THE",
+     "start": 76.684,
+     "end": 76.764
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 76.804,
+   "end": 77.604,
+   "words": [
+    {
+     "text": "BOTTOM,",
+     "start": 76.804,
+     "end": 77.104
+    },
+    {
+     "text": "OR",
+     "start": 77.484,
+     "end": 77.564
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 77.604,
+   "end": 77.964,
+   "words": [
+    {
+     "text": "THE",
+     "start": 77.604,
+     "end": 77.664
+    },
+    {
+     "text": "NEXT",
+     "start": 77.704,
+     "end": 77.924
+    }
+   ],
+   "scale": 1.0
+  },
+  {
+   "start": 77.964,
+   "end": 78.92,
+   "words": [
+    {
+     "text": "CLAUSE?",
+     "start": 77.964,
+     "end": 78.52
+    }
+   ],
+   "scale": 1.0
+  }
+ ]
+}

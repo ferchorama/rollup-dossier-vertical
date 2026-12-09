@@ -1,0 +1,15 @@
+# machine-local settings and environments
+.rollup-local.json
+*.local.json
+.venv/
+.rollup-env/
+__pycache__/
+*.pyc
+node_modules/
+# renders and scratch (the shipped .wav takes are source assets and stay tracked)
+out/
+renders/
+*.mp4
+*.mov
+.DS_Store
+Thumbs.db

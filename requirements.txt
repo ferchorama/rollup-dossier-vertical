@@ -1,0 +1,6 @@
+# rollup-dossier-vertical: Python dependencies (setup.ps1 / setup.sh install these into <work>/.venv)
+numpy>=1.24
+pillow>=10
+faster-whisper>=1.0
+# Earshot procedural SFX (earshot_sfx.py, make_bed.sh), pinned
+earshot[images] @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97

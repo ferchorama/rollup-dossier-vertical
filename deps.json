@@ -1,0 +1,41 @@
+{
+  "tools": {
+    "ffmpeg": "ffmpeg",
+    "ffprobe": "ffmpeg",
+    "node": "Node >= 20 (nodejs.org)",
+    "npm": "Node >= 20 (nodejs.org)"
+  },
+  "modules": [
+    [
+      "numpy",
+      "numpy",
+      true,
+      ""
+    ],
+    [
+      "PIL",
+      "pillow",
+      true,
+      ""
+    ],
+    [
+      "faster_whisper",
+      "faster-whisper",
+      true,
+      ""
+    ],
+    [
+      "torch",
+      "-r requirements-gpu.txt",
+      false,
+      "words.py forced alignment"
+    ],
+    [
+      "torchaudio",
+      "-r requirements-gpu.txt",
+      false,
+      "words.py forced alignment"
+    ]
+  ],
+  "earshot": true
+}

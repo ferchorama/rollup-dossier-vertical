@@ -1,0 +1,178 @@
+{
+ "sounds": {
+  "whoosh-clean": {
+   "file": "whoosh-clean.wav",
+   "sound": "swoosh/out",
+   "seed": 1,
+   "args": [],
+   "gain_db": -1.8,
+   "level": "matched to the file it replaced",
+   "sha256": "6b9a2df37484ed97273ed151c20de05edc2126a681a08a29cd5daf7f9a2a5524",
+   "dur_s": 0.606,
+   "peak_s": 0.029,
+   "onset_s": 0.0,
+   "lufs_max": -14.0,
+   "peak_dbfs": -4.6,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": []
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "whoosh-jump": {
+   "file": "whoosh-jump.wav",
+   "sound": "whoosh/fast",
+   "seed": 1,
+   "args": [],
+   "gain_db": -3.3,
+   "level": "matched to the file it replaced",
+   "sha256": "da975e1329e582a7d5e20911c70524680246b1ea3ad8d3d988866c15c93e547d",
+   "dur_s": 0.239,
+   "peak_s": 0.041,
+   "onset_s": 0.0,
+   "lufs_max": -15.6,
+   "peak_dbfs": -4.6,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": []
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "whoosh_a": {
+   "file": "whoosh_a.wav",
+   "sound": "whoosh/soft",
+   "seed": 1,
+   "args": [],
+   "gain_db": -1.9,
+   "level": "set peak",
+   "sha256": "e86e1c5d419777d434f916d1b9026e7277e82f2588c4356ef91cde92ee1a142c",
+   "dur_s": 0.375,
+   "peak_s": 0.26,
+   "onset_s": 0.015,
+   "lufs_max": -14.9,
+   "peak_dbfs": -3.0,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": []
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "whoosh_b": {
+   "file": "whoosh_b.wav",
+   "sound": "whoosh/soft",
+   "seed": 2,
+   "args": [],
+   "gain_db": -1.9,
+   "level": "set peak",
+   "sha256": "31a4537b60e9a9fdfaea3ccee2f4755cfa5b0b143cd47743ca068ff9a0bedc24",
+   "dur_s": 0.397,
+   "peak_s": 0.284,
+   "onset_s": 0.01,
+   "lufs_max": -14.2,
+   "peak_dbfs": -3.0,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": []
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "tick_glass": {
+   "file": "tick_glass.wav",
+   "sound": "tick/glass",
+   "seed": 1,
+   "args": [],
+   "gain_db": -1.7,
+   "level": "set peak",
+   "sha256": "daf62399ba7abebbfbea27e8192efec476b68a370eac99361b1f3ae3514c2a8d",
+   "dur_s": 0.704,
+   "peak_s": 0.002,
+   "onset_s": 0.0,
+   "lufs_max": -14.1,
+   "peak_dbfs": -3.0,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": []
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "stamp": {
+   "file": "stamp.wav",
+   "sound": "stamp/press",
+   "seed": 1,
+   "args": [],
+   "gain_db": -1.5,
+   "level": "set peak",
+   "sha256": "c9636f83462b136fea2401a9ea8e608b175c89d3f866d1b5b997331516f2d7ba",
+   "dur_s": 0.372,
+   "peak_s": 0.007,
+   "onset_s": 0.0,
+   "lufs_max": -18.9,
+   "peak_dbfs": -3.0,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": [
+     {
+      "code": "tail",
+      "msg": "the tail rises again by 31 dB (a second event, a roll or a double member)"
+     }
+    ]
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "click": {
+   "file": "click.wav",
+   "sound": "switch/small",
+   "seed": 1,
+   "args": [],
+   "gain_db": -1.9,
+   "level": "set peak",
+   "sha256": "56cc3ea9e4d591a9c3798757ef09495cbdaeb2b6e1fb322e3b643d4bee1260cf",
+   "dur_s": 0.362,
+   "peak_s": 0.078,
+   "onset_s": 0.042,
+   "lufs_max": -17.8,
+   "peak_dbfs": -3.0,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": []
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  },
+  "page_turn": {
+   "file": "page_turn.wav",
+   "sound": "paper/page",
+   "seed": 1,
+   "args": [],
+   "gain_db": -0.2,
+   "level": "set peak",
+   "sha256": "5b31bb533222eb4318495945693c13d9c8e35d8e6c69430539e7480f9a5372db",
+   "dur_s": 0.5,
+   "peak_s": 0.19,
+   "onset_s": 0.007,
+   "lufs_max": -14.0,
+   "peak_dbfs": -3.0,
+   "checks": {
+    "ok": true,
+    "warnings": [],
+    "notes": [
+     {
+      "code": "tail",
+      "msg": "the tail rises again by 15 dB (a second event, a roll or a double member)"
+     }
+    ]
+   },
+   "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed"
+  }
+ },
+ "generator": "earshot_sfx.py",
+ "earshot": "earshot 1.0.0",
+ "licence": "Generated with Earshot (procedural synthesis, no third-party recordings); free for any use, no credit needed",
+ "format": "wav 48 kHz stereo pcm_s16le"
+}
